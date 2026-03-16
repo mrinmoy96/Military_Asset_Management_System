@@ -11,7 +11,9 @@ const assignmentRoutes = require('./Routes/assignments');
 const expenditureRoutes = require('./Routes/expenditures');
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "https://military-asset.vercel.app"
+}));
 app.use(express.json());
 
 // Routes
